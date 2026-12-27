@@ -64,7 +64,7 @@ for b in bots:
  u,n,c,e,d,a,z,f,url=b.values()
  near=[x for x in bots if x!=b]
  near=related(b,near)
- inline=u in 'wiki gif pic imdb bold vid chessy_bot HangmanBot SpotyBot'.split()
+ inline=u in 'GameBot wiki gif pic imdb bold vid chessy_bot HangmanBot SpotyBot'.split()
  intro='공유할 채팅방의 입력창을 여세요. 봇을 그룹에 초대할 필요가 없어요.' if inline else '위 링크로 텔레그램을 열고 @'+u+' 계정인지 확인한 뒤 시작을 누르세요.'
  extra='<p>생성 후 /mybots에서 설정을 변경할 수 있어요. 자동 응답을 받으려면 별도 프로그램을 연결해야 합니다. 토큰이 노출되면 /revoke로 폐기하세요.</p><a href="https://core.telegram.org/bots/tutorial">공식 개발 가이드 ↗</a>' if u=='BotFather' else ''
  if u=='BotFather':
