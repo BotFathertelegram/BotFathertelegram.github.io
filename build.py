@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+from editorial import metadata,category,publish_blog,topics,postlink
 from directory import validate,related,details,badge
 root='https://botfathertelegram.github.io'
 issue='https://github.com/BotFathertelegram/BotFathertelegram.github.io/issues/new'
@@ -11,14 +12,23 @@ cats=list(dict.fromkeys(b['c'] for b in bots))
 validate(bots)
 pages=[]
 logo='<a class="brand" href="/"><img src="/logo.svg" width="36" alt="">텔레그램 봇</a>'
-nav=logo+'<nav><a href="/bots/">전체 봇</a><a href="/ranking/">추천 순위</a><a href="/free-bots/">무료 봇</a><a href="/categories/">카테고리</a><a href="/create-bot/">봇 만들기</a><a href="/tools/">무료 도구</a><a href="/recommended/">목적별 추천</a></nav><a class="saved" href="/favorites/">♡ 즐겨찾기</a>'
+nav=logo+'<nav><a href="/bots/">전체 봇</a><a href="/ranking/">추천 순위</a><a href="/free-bots/">무료 봇</a><a href="/categories/">카테고리</a><a href="/create-bot/">봇 만들기</a><a href="/tools/">무료 도구</a><a href="/recommended/">목적별 추천</a><a href="/blog/">이용 가이드</a></nav><a class="saved" href="/favorites/">♡ 즐겨찾기</a>'
 def page(url,title,desc,body):
  pages.append(root+url)
  dest=Path('.'+url+'index.html')
  dest.parent.mkdir(exist_ok=True,parents=True)
  meta='<meta name="robots" content="noindex">' if url=='/favorites/' else ''
- data={'@context':'https://schema.org','@type':'WebSite' if url=='/' else 'WebPage','name':title,'description':desc,'url':root+url,'inLanguage':'ko'}
- dest.write_text(f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script><script defer src="/app.js"></script><script defer src="/tools.js"></script><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap">텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
+ data=metadata(url,title,desc,body)
+ if url.startswith('/categories/') and url!='/categories/':
+  c=cats[int(url.split('/')[2])-1]
+  body=body.replace('<p>'+desc+'</p>','<p>기능과 요금을 비교하고 봇을 선택해 사용 순서를 확인하세요.</p>').replace('<div class="layout">',category(c)+'<div class="layout">')
+ elif url.startswith('/bots/') and url!='/bots/':
+  c=next(x['c'] for x in bots if x['url']==url)
+  body=body.replace('<h2>함께 살펴볼 봇',postlink(topics.get(c,('free-check',))[0])+'<h2>함께 살펴볼 봇')
+ tools='<script defer src="/tools.js"></script>' if url.startswith('/tools/') or url in ['/commands/','/chat-id/','/bot-api/','/submit/'] else ''
+ app='<script defer src="/app.js"></script>' if 'data-id=' in body else ''
+ tag='article' if url.startswith('/blog/') and url!='/blog/' else 'website'
+ dest.write_text(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><meta property="og:type" content="{tag}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="텔레그램 봇 가이드" href="/rss.xml"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{data}</script>{app}{tools}</head><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap"><div class="footnav"><a href="/blog/">이용 가이드</a><a href="/rss.xml">RSS 구독</a><a href="/sitemap.xml">사이트맵</a></div>텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
 def icon(b):
  return f'<i style="--h:{(bots.index(b)*67+205)%360}">{b["e"]}</i>'
 def heart(b):
@@ -44,7 +54,7 @@ listing('/free-bots/','무료 텔레그램 봇 추천 순위','기본 기능을 
 listing('/favorites/','즐겨찾기','하트를 누른 봇이 이 브라우저에 저장됩니다.',bots)
 page('/categories/','텔레그램 봇 카테고리',f'기능별로 찾는 봇 {len(cats)}개 분류','<section class="paper cats"><h1>봇 카테고리</h1>'+catlinks()+'</section>')
 for i,c in enumerate(cats,1):
- listing(f'/categories/{i}/',c+' 텔레그램 봇',c+'에 활용할 수 있는 봇의 기능과 시작 방법을 확인하세요.',[b for b in bots if b['c']==c])
+ listing(f'/categories/{i}/',c+' 텔레그램 봇',topics.get(c,('',c+' 봇 기능 비교'))[1].split('. ')[0]+'.',[b for b in bots if b['c']==c])
 page('/ranking/','텔레그램 봇 추천 순위 TOP 10','처음 사용하기 좋은 텔레그램 봇 10개','<section class="paper"><h1>편집자 추천 TOP 10</h1><p>첫 사용의 간편함, 활용 범위, 비용 부담을 고려해 선정했습니다. 텔레그램 전체 이용자 통계와는 별개입니다.</p>'+ranks(bots[:10])+'</section>')
 for b in bots:
  u,n,c,e,d,a,z,f,url=b.values()
@@ -58,6 +68,7 @@ for b in bots:
  page(url,('텔레그램 봇파더로 봇 만들기 · ' if u=='BotFather' else '')+n+' 사용법 및 소개 | 텔레그램 봇',d+' @'+u+' 시작 방법과 요금 안내.',f'''<section class="paper"><a href="/bots/">전체 봇</a>　/　<a href="/categories/{cats.index(c)+1}/">{c}</a><div class="row head">{icon(b)}<h1>{n}</h1>{heart(b)}</div><p>@{u} · {f}</p><h2>{d}</h2><a class="go" href="https://t.me/{u}" target="_blank" rel="noopener noreferrer">텔레그램에서 열기 ↗</a><h2>이용 방법</h2><ol><li>{intro}</li><li>{a}</li><li>{z}</li></ol>{extra}{details(u)}<p>비밀번호와 로그인 인증번호를 봇에 보내지 마세요.</p><a class="blue" href="/submit/?bot={u}">이 봇 정보 수정·신고 →</a><h2>함께 살펴볼 봇</h2><div class="grid">{''.join(map(card,near[:2]))}</div></section>''')
 from guides import publish
 publish(page,bots,card,issue)
+publish_blog(page,cats)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+p+'</loc></url>' for p in pages if not p.endswith('/favorites/'))+'</urlset>')
 Path('.nojekyll').touch()

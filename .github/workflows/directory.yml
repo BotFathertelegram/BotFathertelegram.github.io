@@ -2,7 +2,7 @@ name: Directory validation
 on:
   push:
     branches: [main]
-    paths: ['bots.txt', 'directory.py', 'build.py', 'guides.py', 'verified.json', '.github/workflows/directory.yml']
+    paths: ['bots.txt', 'directory.py', 'build.py', 'guides.py', 'editorial.py', 'posts.txt', 'topics.txt', 'audit.py', 'verified.json', '.github/workflows/directory.yml']
   workflow_dispatch:
   schedule:
     - cron: '20 2 * * 1'
@@ -20,4 +20,4 @@ jobs:
       - run: python3 audit.py
       - if: github.event_name != 'push'
         run: python3 audit.py --online
-      - run: git diff --exit-code -- '*.html' sitemap.xml
+      - run: git diff --exit-code -- '*.html' sitemap.xml rss.xml

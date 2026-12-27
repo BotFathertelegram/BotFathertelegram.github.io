@@ -17,6 +17,23 @@ for f in pages:
 for u in ids:
  assert 'https://t.me/'+u+'"' in Path('bots',u.lower(),'index.html').read_text()
 print(len(ids),'profiles,',len(pages),'pages OK')
+titles=set()
+descriptions=set()
+for f in pages:
+ text=f.read_text()
+ url='https://botfathertelegram.github.io/'+str(f.parent.as_posix()).strip('.')+('/' if f.parent!=Path('.') else '')
+ assert f'rel="canonical" href="{url}"' in text,f
+ graph=json.loads(re.search(r'application/ld\+json">(.*?)</script>',text).group(1))['@graph']
+ assert graph[1]['url']==url
+ titles.add(graph[1]['name'])
+ descriptions.add(graph[1]['description'])
+ assert (url in urls)==('/favorites/' not in url)
+assert len(titles)==len(pages),len(titles)
+assert len(descriptions)==len(pages),len(descriptions)
+entries=ElementTree.parse('rss.xml').findall('channel/item')
+assert {i.findtext('link') for i in entries}=={url for url in urls if '/blog/' in url and not url.endswith('/blog/')}
+assert len(entries)==len(set(i.findtext('guid') for i in entries))
+print(len(entries),'RSS posts verified')
 if '--online' not in sys.argv: sys.exit()
 def probe(u):
  time.sleep(.8)
