@@ -1,7 +1,7 @@
 import re,json
 from pathlib import Path
 checks=json.loads(Path('verified.json').read_text())
-ko={'jh_python_bot','grouphelp_ko_bot','timerxbot','bestpricechoice_bot'}
+ko={k for k,v in json.loads(Path('profiles.json').read_text()).items() if v[5]}
 sources={'skeddybot':'https://skeddy.me/','livegrambot':'https://livegram.io/','missrose_bot':'https://missrose.org/FAQ/','ifttt':'https://ifttt.com/plans','grouphelpbot':'https://www.grouphelp.top/','botfather':'https://core.telegram.org/bots'}
 clusters=[
  'myidbot getmyid_bot getidsbot userinfobot showjsonbot idstickerbot',

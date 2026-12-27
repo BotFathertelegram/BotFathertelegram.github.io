@@ -34,6 +34,13 @@ entries=ElementTree.parse('rss.xml').findall('channel/item')
 assert {i.findtext('link') for i in entries}=={url for url in urls if '/blog/' in url and not url.endswith('/blog/')}
 assert len(entries)==len(set(i.findtext('guid') for i in entries))
 print(len(entries),'RSS posts verified')
+from sync import parse
+known=json.loads(Path("index-data.json").read_text())
+assert len(known)==len({r[0].lower() for r in known})
+assert all(re.fullmatch("[a-zA-Z][a-zA-Z0-9_]{2,31}",r[0]) and (r[2] is None or isinstance(r[2],int)) for r in known)
+assert parse('<meta property="og:title" content="Test"><div>@ExampleBot</div>7 123 456 monthly users <b>Start Bot</b>',"examplebot")[1]==7123456
+assert parse('<div class="tgme_page">Send Message</div>',"examplebot") is False
+print(len(known),'listed',sum(bool(r[2]) for r in known),'public counts')
 if '--online' not in sys.argv: sys.exit()
 def probe(u):
  time.sleep(.8)

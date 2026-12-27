@@ -1,0 +1,33 @@
+name: Refresh public Telegram profiles
+on:
+  schedule:
+    - cron: '15 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sync.py', '.github/workflows/profiles.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency: public-profile-refresh
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 sync.py
+      - run: sh refresh.sh
+      - name: Save verified public data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          git add profiles.json photos.json index-data.json review.json verified.json '*.html' sitemap.xml
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name github-actions
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Update verified bot profiles and public monthly counts"
+          git push origin HEAD:main
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

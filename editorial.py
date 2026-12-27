@@ -16,7 +16,7 @@ def category(c):
 def metadata(url,title,desc,body):
  full=root+url
  article=url.startswith('/blog/') and url!='/blog/'
- group=url in ['/blog/','/categories/','/bots/','/ranking/','/new-bots/','/free-bots/','/recommended/'] or url.startswith('/categories/')
+ group=url in ['/explore/','/blog/','/categories/','/bots/','/ranking/','/new-bots/','/free-bots/','/recommended/'] or url.startswith('/categories/')
  info={'@type':'BlogPosting' if article else 'CollectionPage' if group else 'WebPage','name':title,'description':desc,'url':full,'inLanguage':'ko','isPartOf':{'@id':root+'/#site'}}
  graph=[{'@type':'WebSite','@id':root+'/#site','name':'텔레그램 봇','url':root+'/'},info]
  if article:

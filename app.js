@@ -11,6 +11,7 @@ function render(){
  if(!q)return
  const norm=x=>x.toLowerCase().replace(/[\s@·]/g,'')
  const key=norm(q.value)
+ $('#globalLink').href='/explore/?q='+encodeURIComponent(q.value)
  const onlyKo=$('#korean')?.getAttribute?.('aria-pressed')==='true'
  let count=0
  for(const el of cards){
@@ -41,3 +42,8 @@ if(q){
 }
 window.onpageshow=()=>{try{saved=new Set(JSON.parse(localStorage.getItem('bot-hearts')||'[]'))}catch{}render()}
 render()
+if(q){
+ q.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&!e.isComposing&&q.value.trim()){e.preventDefault();location.href='/explore/?q='+encodeURIComponent(q.value.trim())}
+ })
+}
