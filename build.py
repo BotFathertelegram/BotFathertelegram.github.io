@@ -26,6 +26,7 @@ def page(url,title,desc,body):
  dest=Path('.'+url+'index.html')
  dest.parent.mkdir(exist_ok=True,parents=True)
  meta='<meta name="robots" content="noindex">' if url=='/favorites/' else ''
+ if url=='/':meta+='<meta name="google-site-verification" content="W5FbpRVxqhJHgKf3ho0dQhQQL02hMql6AG0A9tsJELk" />'
  data=metadata(url,title,desc,body)
  if url.startswith('/categories/') and url!='/categories/':
   c=cats[int(url.split('/')[2])-1]
