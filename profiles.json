@@ -154,7 +154,7 @@
  "controllerbot": [
   "ControllerBot",
   "Controller Bot",
-  268540,
+  262299,
   2,
   "2026-12-27",
   false
@@ -362,7 +362,7 @@
  "livegrambot": [
   "LivegramBot",
   "Livegram Bot",
-  864556,
+  840131,
   10,
   "2026-12-27",
   false
@@ -10650,6 +10650,62 @@
  "mycookbot": [
   "MyCookBot",
   "MyCookBot",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "arena_defense_bot": [
+  "arena_defense_bot",
+  "ARENA DEFENSE",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "catallaxy_bot": [
+  "catallaxy_bot",
+  "Catallaxy - маркетплейс цифровых товаров",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "crazyworld_gamebot": [
+  "CrazyWorld_GameBot",
+  "Crazy World — Strategy Game",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "felinedynastybot": [
+  "FelineDynastyBot",
+  "🐱 🐾Feline Dynasty💎 ✨🎮",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "playful_mind_bot": [
+  "playful_mind_bot",
+  "Playful Mind",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "rignitebot": [
+  "RigniteBot",
+  "Rignite — Tap to Earn Mining",
+  null,
+  10,
+  "2026-12-27",
+  false
+ ],
+ "squad_signal_bot": [
+  "squad_signal_bot",
+  "Squad Signal — Crypto Predictions",
   null,
   10,
   "2026-12-27",
