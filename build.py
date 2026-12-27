@@ -10,14 +10,14 @@ cats=list(dict.fromkeys(b['c'] for b in bots))
 assert len(set(b['url'] for b in bots))==30 and len(cats)==20
 pages=[]
 logo='<a class="brand" href="/"><img src="/logo.svg" width="36" alt="">텔레그램 봇</a>'
-nav=logo+'<nav><a href="/bots/">전체 봇</a><a href="/ranking/">추천 순위</a><a href="/free-bots/">무료 봇</a><a href="/categories/">카테고리</a><a href="/bots/botfather/">봇 만들기</a></nav><a class="saved" href="/favorites/">♡ 즐겨찾기</a>'
+nav=logo+'<nav><a href="/bots/">전체 봇</a><a href="/ranking/">추천 순위</a><a href="/free-bots/">무료 봇</a><a href="/categories/">카테고리</a><a href="/create-bot/">봇 만들기</a><a href="/tools/">무료 도구</a><a href="/recommended/">목적별 추천</a></nav><a class="saved" href="/favorites/">♡ 즐겨찾기</a>'
 def page(url,title,desc,body):
  pages.append(root+url)
  dest=Path('.'+url+'index.html')
  dest.parent.mkdir(exist_ok=True,parents=True)
  meta='<meta name="robots" content="noindex">' if url=='/favorites/' else ''
  data={'@context':'https://schema.org','@type':'WebSite' if url=='/' else 'WebPage','name':title,'description':desc,'url':root+url,'inLanguage':'ko'}
- dest.write_text(f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script><script defer src="/app.js"></script><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap">텔레그램 봇 · 비공식 한국어 디렉토리　<a href="{issue}">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
+ dest.write_text(f'''<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{json.dumps(data,ensure_ascii=False)}</script><script defer src="/app.js"></script><script defer src="/tools.js"></script><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap">텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
 def icon(b):
  return f'<i style="--h:{(bots.index(b)*67+205)%360}">{b["e"]}</i>'
 def heart(b):
@@ -32,7 +32,7 @@ side='<aside><h2>추천 봇 TOP 5</h2>'+ranks(bots[:5])+'<a class="blue" href="/
 def listing(url,title,sub,items):
  hero=f'''<section class="hero"><h1>{title}</h1><p>{sub}</p><label><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#1388ee" stroke-width="2.3"><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input type="search" aria-label="봇 검색" placeholder="이름, @아이디, 기능으로 검색하세요"></label><div class="tags">바로 찾기 {''.join('<button>'+s+'</button>' for s in ['봇파더','번역','RSS','그룹 관리'])}</div></section>'''
  controls='<div class="controls"><h2>봇 목록 <b id="total" aria-live="polite">'+str(len(items))+'</b></h2><select id="cat" aria-label="카테고리"><option value="">전체 분류</option>'+''.join('<option>'+c+'</option>' for c in cats if any(b['c']==c for b in items))+'</select><select id="fee" aria-label="요금"><option value="">전체 요금</option>'+''.join('<option>'+f+'</option>' for f in dict.fromkeys(b['f'] for b in items))+'</select><select id="sort" aria-label="정렬"><option>추천순</option><option>이름순</option></select></div>'
- body=hero+'<div class="layout"><aside class="cats"><h2>카테고리</h2><a href="/bots/">전체 봇<b>30</b></a>'+catlinks()+'</aside><div>'+controls+'<div class="grid">'+''.join(map(card,items))+'</div><div id="empty" hidden>표시할 봇이 없어요. <a href="/bots/">전체 봇 보기 →</a></div></div><div>'+side+'</div></div>'
+ body=hero+('<div class="shortcuts"><a href="/chat-id/">Chat ID 확인</a><a href="/commands/">봇파더 명령어</a><a href="/bot-api/">API 사용법</a><a href="/submit/">＋ 봇 등록</a></div>' if url=='/' else '')+'<div class="layout"><aside class="cats"><h2>카테고리</h2><a href="/bots/">전체 봇<b>30</b></a>'+catlinks()+'</aside><div>'+controls+'<div class="grid">'+''.join(map(card,items))+'</div><div id="empty" hidden>표시할 봇이 없어요. <a href="/bots/">전체 봇 보기 →</a></div></div><div>'+side+'</div></div>'
  page(url,'텔레그램 봇 추천 및 무료 봇 순위 | 검색·사용법·봇 만들기' if url=='/' else title+' | 텔레그램 봇',sub,body)
 listing('/','나에게 딱 맞는 텔레그램 봇 찾기','20개 카테고리에서 봇 30개의 기능과 사용법을 비교해 보세요.',bots)
 listing('/bots/','텔레그램 봇 모음','이름이나 기능을 검색하고 요금과 카테고리로 좁혀 보세요.',bots)
@@ -47,9 +47,13 @@ for b in bots:
  near=[x for x in bots if x!=b]
  near.sort(key=lambda x:x['c']!=c)
  inline=u in 'wiki gif pic imdb bold vid'.split()
- intro='공유할 채팅방의 입력창을 여세요. 봇을 그룹에 초대할 필요가 없어요.' if inline else '아래 링크로 텔레그램을 열고 @'+u+' 계정인지 확인한 뒤 시작을 누르세요.'
+ intro='공유할 채팅방의 입력창을 여세요. 봇을 그룹에 초대할 필요가 없어요.' if inline else '위 링크로 텔레그램을 열고 @'+u+' 계정인지 확인한 뒤 시작을 누르세요.'
  extra='<p>생성 후 /mybots에서 설정을 변경할 수 있어요. 자동 응답을 받으려면 별도 프로그램을 연결해야 합니다. 토큰이 노출되면 /revoke로 폐기하세요.</p><a href="https://core.telegram.org/bots/tutorial">공식 개발 가이드 ↗</a>' if u=='BotFather' else ''
- page(url,('텔레그램 봇파더로 봇 만들기 · ' if u=='BotFather' else '')+n+' 사용법 및 소개 | 텔레그램 봇',d+' @'+u+' 시작 방법과 요금 안내.',f'''<section class="paper"><a href="/bots/">전체 봇</a>　/　<a href="/categories/{cats.index(c)+1}/">{c}</a><div class="row head">{icon(b)}<h1>{n}</h1>{heart(b)}</div><p>@{u} · {f}</p><h2>{d}</h2><a class="go" href="https://t.me/{u}" target="_blank" rel="noopener noreferrer">텔레그램에서 열기 ↗</a><h2>이용 방법</h2><ol><li>{intro}</li><li>{a}</li><li>{z}</li></ol>{extra}<p>공개 프로필 확인일 2026.12.27 · 실제 응답과 요금은 달라질 수 있습니다. 비밀번호와 로그인 인증번호를 봇에 보내지 마세요.</p><h2>함께 살펴볼 봇</h2><div class="grid">{''.join(map(card,near[:2]))}</div></section>''')
+ if u=='BotFather':
+  extra+='<h2>봇파더 설정 순서</h2><ol><li>/mybots에서 사용자 이름을 확인하고 수정할 봇을 선택하세요.</li><li>/setdescription에 봇이 해 주는 일을 한 문장으로 적으세요. /setabouttext에는 프로필에 보일 짧은 소개를 넣으세요.</li><li>/setcommands에서 봇을 선택하고 아래 두 줄을 보내세요. 채팅창에서 /를 입력해 목록을 확인하세요.</li></ol><pre>start - 시작하기\nhelp - 도움말</pre><p>메뉴 등록만으로 응답이 전송되지는 않습니다. 각 명령어에 대한 처리는 봇 프로그램에 추가하세요.</p><a class="blue" href="/commands/">명령어 검색 및 복사 →</a><a class="blue" href="/create-bot/">첫 메시지 보내기 →</a>'
+ page(url,('텔레그램 봇파더로 봇 만들기 · ' if u=='BotFather' else '')+n+' 사용법 및 소개 | 텔레그램 봇',d+' @'+u+' 시작 방법과 요금 안내.',f'''<section class="paper"><a href="/bots/">전체 봇</a>　/　<a href="/categories/{cats.index(c)+1}/">{c}</a><div class="row head">{icon(b)}<h1>{n}</h1>{heart(b)}</div><p>@{u} · {f}</p><h2>{d}</h2><a class="go" href="https://t.me/{u}" target="_blank" rel="noopener noreferrer">텔레그램에서 열기 ↗</a><h2>이용 방법</h2><ol><li>{intro}</li><li>{a}</li><li>{z}</li></ol>{extra}<p>공개 프로필 확인일 2026.12.27 · 실제 응답과 요금은 달라질 수 있습니다. 비밀번호와 로그인 인증번호를 봇에 보내지 마세요.</p><a class="blue" href="/submit/?bot={u}">이 봇 정보 수정·신고 →</a><h2>함께 살펴볼 봇</h2><div class="grid">{''.join(map(card,near[:2]))}</div></section>''')
+from guides import publish
+publish(page,bots,card,issue)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+p+'</loc></url>' for p in pages if not p.endswith('/favorites/'))+'</urlset>')
 Path('.nojekyll').touch()

@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
 let saved=new Set()
 try{saved=new Set(JSON.parse(localStorage.getItem('bot-hearts')||'[]'))}catch{}
-const cards=all('article'), q=$('input'),cat=$('#cat'),fee=$('#fee'),sort=$('#sort')
+const cards=all('article'), q=$('input[type=search]'),cat=$('#cat'),fee=$('#fee'),sort=$('#sort')
 function render(){
  for(const h of all('[data-id]')){
  const on=saved.has(h.dataset.id)
