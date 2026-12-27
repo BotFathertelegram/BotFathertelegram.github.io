@@ -1,6 +1,7 @@
 from pathlib import Path
 import json
 import catalog
+from manuals import manuals
 from editorial import metadata,category,publish_blog,topics,postlink
 from directory import validate,related,details,badge
 root='https://botfathertelegram.github.io'
@@ -57,6 +58,7 @@ listing('/favorites/','즐겨찾기','하트를 누른 봇이 이 브라우저�
 page('/categories/','텔레그램 봇 카테고리',f'기능별로 찾는 봇 {len(cats)}개 분류','<section class="paper cats"><h1>봇 카테고리</h1>'+catlinks()+'</section>')
 for i,c in enumerate(cats,1):
  listing(f'/categories/{i}/',c+' 텔레그램 봇',topics.get(c,('',c+' 봇 기능 비교'))[1].split('. ')[0]+'.',[b for b in bots if b['c']==c])
+assert manuals.keys() <= {b["u"] for b in bots}
 catalog.publish(page,bots)
 for b in bots:
  u,n,c,e,d,a,z,f,url=b.values()
@@ -67,7 +69,8 @@ for b in bots:
  extra='<p>생성 후 /mybots에서 설정을 변경할 수 있어요. 자동 응답을 받으려면 별도 프로그램을 연결해야 합니다. 토큰이 노출되면 /revoke로 폐기하세요.</p><a href="https://core.telegram.org/bots/tutorial">공식 개발 가이드 ↗</a>' if u=='BotFather' else ''
  if u=='BotFather':
   extra+='<h2>봇파더 설정 순서</h2><ol><li>/mybots에서 사용자 이름을 확인하고 수정할 봇을 선택하세요.</li><li>/setdescription에 봇이 해 주는 일을 한 문장으로 적으세요. /setabouttext에는 프로필에 보일 짧은 소개를 넣으세요.</li><li>/setcommands에서 봇을 선택하고 아래 두 줄을 보내세요. 채팅창에서 /를 입력해 목록을 확인하세요.</li></ol><pre>start - 시작하기\nhelp - 도움말</pre><p>메뉴 등록만으로 응답이 전송되지는 않습니다. 각 명령어에 대한 처리는 봇 프로그램에 추가하세요.</p><a class="blue" href="/commands/">명령어 검색 및 복사 →</a><a class="blue" href="/create-bot/">첫 메시지 보내기 →</a>'
- page(url,('텔레그램 봇파더로 봇 만들기 · ' if u=='BotFather' else '')+n+' 사용법 및 소개 | 텔레그램 봇',d+' @'+u+' 시작 방법과 요금 안내.',f'''<section class="paper"><a href="/bots/">전체 봇</a>　/　<a href="/categories/{cats.index(c)+1}/">{c}</a><div class="row head">{icon(b)}<h1>{n}</h1>{heart(b)}</div><p>@{u} · {f}</p><h2>{d}</h2>{catalog.mini(u)}<a class="go" href="https://t.me/{u}" target="_blank" rel="noopener noreferrer">텔레그램에서 열기 ↗</a><h2>이용 방법</h2><ol><li>{intro}</li><li>{a}</li><li>{z}</li></ol>{extra}{details(u)}<p>비밀번호와 로그인 인증번호를 봇에 보내지 마세요.</p><a class="blue" href="/submit/?bot={u}">이 봇 정보 수정·신고 →</a><h2>함께 살펴볼 봇</h2><div class="grid">{''.join(map(card,near[:2]))}</div></section>''')
+ title,lead,guide=manuals.get(u,(n+' 사용법 및 소개 | 텔레그램 봇','', ''))
+ page(url,title,lead or d+' @'+u+' 시작 방법과 요금 안내.', f'''<section class="paper"><a href="/bots/">전체 봇</a>　/　<a href="/categories/{cats.index(c)+1}/">{c}</a><div class="row head">{icon(b)}<h1>{n}</h1>{heart(b)}</div><p>@{u} · {f}</p><h2>{d}</h2>{("<p>"+lead+"</p>") if lead else ""}{catalog.mini(u)}<a class="go" href="https://t.me/{u}" target="_blank" rel="noopener noreferrer">텔레그램에서 열기 ↗</a><h2>이용 방법</h2><ol><li>{intro}</li><li>{a}</li><li>{z}</li></ol>{extra}{guide}{details(u)}<p>비밀번호와 로그인 인증번호를 봇에 보내지 마세요.</p><a class="blue" href="/submit/?bot={u}">이 봇 정보 수정·신고 →</a><h2>함께 살펴볼 봇</h2><div class="grid">{''.join(map(card,near[:2]))}</div></section>''')
 from guides import publish
 publish(page,bots,card,issue)
 publish_blog(page,cats)

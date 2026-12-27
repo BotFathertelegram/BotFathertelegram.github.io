@@ -2,7 +2,7 @@ name: Directory validation
 on:
   push:
     branches: [main]
-    paths: ['bots.txt', 'catalog.py', 'profiles.json', 'explore.js', 'sync.py', 'directory.py', 'build.py', 'guides.py', 'editorial.py', 'posts.txt', 'topics.txt', 'audit.py', 'verified.json', '.github/workflows/directory.yml']
+    paths: ['bots.txt', 'catalog.py', 'profiles.json', 'explore.js', 'sync.py', 'directory.py', 'build.py', 'manuals.py', 'manuals.txt', 'guides.py', 'editorial.py', 'posts.txt', 'topics.txt', 'audit.py', 'verified.json', '.github/workflows/directory.yml']
   workflow_dispatch:
   schedule:
     - cron: '20 2 * * 1'
