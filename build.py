@@ -6,6 +6,12 @@ from editorial import metadata,category,publish_blog,topics,postlink
 from directory import validate,related,details,badge
 root='https://botfathertelegram.github.io'
 issue='https://github.com/BotFathertelegram/BotFathertelegram.github.io/issues/new'
+google_tag='''<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPR2NXB3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>'''
 bots=[]
 for row in Path('bots.txt').read_text().splitlines():
  u,n,c,e,d,a,b,*fee=row.split('|')
@@ -30,7 +36,7 @@ def page(url,title,desc,body):
  tools='<script defer src="/tools.js"></script>' if url.startswith('/tools/') or url in ['/commands/','/chat-id/','/bot-api/','/submit/'] else ''
  app='<script defer src="/app.js"></script>' if 'data-id=' in body else ''
  tag='article' if url.startswith('/blog/') and url!='/blog/' else 'website'
- dest.write_text(f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><meta property="og:type" content="{tag}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="텔레그램 봇 가이드" href="/rss.xml"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{data}</script>{app}{tools}</head><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap"><div class="footnav"><a href="/blog/">이용 가이드</a><a href="/rss.xml">RSS 구독</a><a href="/sitemap.xml">사이트맵</a></div>텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
+ dest.write_text(f'''<!doctype html><html lang="ko"><head>{google_tag}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><meta property="og:type" content="{tag}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="텔레그램 봇 가이드" href="/rss.xml"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{data}</script>{app}{tools}</head><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap"><div class="footnav"><a href="/blog/">이용 가이드</a><a href="/rss.xml">RSS 구독</a><a href="/sitemap.xml">사이트맵</a></div>텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
 def icon(b):
  return f'<i style="--h:{(bots.index(b)*67+205)%360}">{b["e"]}{catalog.photo(b["u"])}</i>'
 def heart(b):
@@ -81,5 +87,5 @@ publish(page,bots,card,issue)
 publish_blog(page,cats)
 Path('robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+root+'/sitemap.xml\n')
 Path('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+p+'</loc></url>' for p in pages if not p.endswith('/favorites/'))+'</urlset>')
-Path('404.html').write_text('''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>페이지를 찾을 수 없습니다 | 텔레그램 봇</title><link rel="stylesheet" href="/style.css"></head><body><main class="wrap"><section class="paper"><a class="brand" href="/">텔레그램 봇</a><h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 삭제된 페이지입니다. 봇의 사용자 이름이나 기능을 검색해 보세요.</p><div class="shortcuts"><a href="/explore/">전체 봇 검색</a><a href="/bots/">한국어 가이드</a><a href="/submit/">오류 제보</a></div></section></main></body></html>''')
+Path('404.html').write_text(f'''<!doctype html><html lang="ko"><head>{google_tag}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>페이지를 찾을 수 없습니다 | 텔레그램 봇</title><link rel="stylesheet" href="/style.css"></head><body><main class="wrap"><section class="paper"><a class="brand" href="/">텔레그램 봇</a><h1>페이지를 찾을 수 없습니다</h1><p>주소가 바뀌었거나 삭제된 페이지입니다. 봇의 사용자 이름이나 기능을 검색해 보세요.</p><div class="shortcuts"><a href="/explore/">전체 봇 검색</a><a href="/bots/">한국어 가이드</a><a href="/submit/">오류 제보</a></div></section></main></body></html>''')
 Path('.nojekyll').touch()

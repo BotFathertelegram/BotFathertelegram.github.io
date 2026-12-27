@@ -6,6 +6,10 @@ from directory import validate
 ids=[line.split('|')[0] for line in Path('bots.txt').read_text().splitlines()]
 assert len(ids)==len(set(u.lower() for u in ids))
 pages=list(Path('.').rglob('index.html'))
+for html in Path('.').rglob('*.html'):
+ source=html.read_text()
+ assert '<head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPR2NXB3"></script>' in source,html
+ assert source.count('googletagmanager.com/')==source.count('GTM-TPR2NXB3')==source.count('function gtag(')==1,html
 urls=[n.text for n in ElementTree.parse('sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]
 assert len(set(urls))==len(urls)==len(pages)-1
 for f in pages:
