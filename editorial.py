@@ -19,16 +19,25 @@ def metadata(url,title,desc,body):
  group=url in ['/explore/','/blog/','/categories/','/bots/','/ranking/','/new-bots/','/free-bots/','/recommended/'] or url.startswith('/categories/')
  info={'@type':'BlogPosting' if article else 'CollectionPage' if group else 'WebPage','name':title,'description':desc,'url':full,'inLanguage':'ko','isPartOf':{'@id':root+'/#site'}}
  graph=[{'@type':'WebSite','@id':root+'/#site','name':'텔레그램 봇','url':root+'/'},info]
+ if url.startswith('/bots/') and url!='/bots/':
+  profile=re.search(r'class="go" href="(https://t.me/[^"]+)"',body)
+  if profile:
+   info['about']={'@type':'Thing','name':'@'+profile[1].rsplit('/',1)[1],'url':profile[1]}
+   info['headline']=title
+   info['genre']='텔레그램 봇 이용 가이드'
+   info['citation']=list(dict.fromkeys(re.findall(r'href="(https://[^"]+)"',body.split('<div class="manual">')[-1].split('<div class="facts">')[0])))
  if article:
   info.update(headline=posts[url.split('/')[2]][0],datePublished=date,author={'@type':'Organization','name':'텔레그램 봇 편집팀','url':root+'/blog/'},mainEntityOfPage=full)
  if group:
   if '<div class="layout">' in body: body=body.split('<div class="grid">',1)[1].split('<div id="empty"')[0]
   matches=list(dict.fromkeys(re.findall(r'href="(/(?:bots|blog|categories)/[^/"]+/)"',body)))
-  if matches:info['mainEntity']={'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':root+x} for i,x in enumerate(matches,1)]}
+  if url in ('/ranking/','/explore/'):
+   matches=re.findall(r'<a class="entry" href="([^"]+)"',body)
+  if matches:info['mainEntity']={'@type':'ItemList','itemListElement':[{'@type':'ListItem','position':i,'url':root+x if x.startswith('/') else x} for i,x in enumerate(matches,1)]}
  if url!='/':
   paths=[('/','홈')]
   section=url.split('/')[1]
-  if url.count('/')>2:paths.append(('/'+section+'/',{'blog':'이용 가이드','bots':'전체 봇','categories':'카테고리','tools':'무료 도구'}[section]))
+  if url.count('/')>2:paths.append(('/'+section+'/',{'blog':'이용 가이드','bots':'한국어 가이드','categories':'카테고리','tools':'무료 도구'}[section]))
   paths.append((url,title.split(' | ')[0]))
   graph.append({'@type':'BreadcrumbList','itemListElement':[{'@type':'ListItem','position':i,'name':n,'item':root+x} for i,(x,n) in enumerate(paths,1)]})
  return json.dumps({'@context':'https://schema.org','@graph':graph},ensure_ascii=False,separators=(',',':'))

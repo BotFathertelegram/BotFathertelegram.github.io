@@ -8,7 +8,7 @@ for block in Path('manuals.txt').read_text().strip().split('\n\n'):
  for row in qa:
   q,a=row.split('|')
   faq+=f'<details><summary>{escape(q)}</summary><p>{escape(a)}</p></details>'
- manuals[key]=(title,lead,f'''<div class="manual"><h2>{heading}</h2><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{escape(sample.replace('~',chr(10)))}</pre><p>{explanation}</p><h2>예상대로 되지 않을 때</h2><p>{check}</p><h2>선택 기준과 이용 범위</h2><p>{choice}</p><h2>자주 묻는 질문</h2>{faq}<p><a class="blue" href="{src}">관련 공식 안내 ↗</a> · 문서 확인 2026년 12월 27일</p></div>''')
+ manuals[key]=(title,lead,f'''<div class="manual"><h2>{heading}</h2><pre style="white-space:pre-wrap;overflow-wrap:anywhere">{escape(sample.replace('~',chr(10)))}</pre><p>{explanation}</p><h2>예상대로 되지 않을 때</h2><p>{check}</p><h2>선택 기준과 이용 범위</h2><p>{choice}</p><h2>자주 묻는 질문</h2>{faq}<p><a class="blue" href="{src}">{"Telegram 공개 프로필" if src.lower()=="https://t.me/"+key.lower() else "참고 자료"} ↗</a> · 자료 확인 2026년 12월 27일</p></div>''')
 
 practice={
 'QuizBot':('배포 전 2인 모의 시험','출제자는 정답을 알고 있으니 문제를 처음 보는 회원 한 명에게 먼저 링크를 보내 보세요. 첫 문항에서는 일부러 오답을 골라 해설이 이해되는지, 다음 문항에서는 시간을 끝까지 써서 지문이 충분히 읽히는지 확인합니다. 두 보기가 모두 맞는 것 같다는 의견이 나오면 해설에만 조건을 적지 말고 질문 자체에 조건을 넣으세요. 마지막에는 개인 연습 링크와 그룹에서 함께 시작하는 방식을 구별해 공지하세요.'),

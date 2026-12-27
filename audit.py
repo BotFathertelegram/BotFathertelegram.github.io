@@ -41,6 +41,36 @@ assert all(re.fullmatch("[a-zA-Z][a-zA-Z0-9_]{2,31}",r[0]) and (r[2] is None or 
 assert parse('<meta property="og:title" content="Test"><div>@ExampleBot</div>7 123 456 monthly users <b>Start Bot</b>',"examplebot")[1]==7123456
 assert parse('<div class="tgme_page">Send Message</div>',"examplebot") is False
 print(len(known),'listed',sum(bool(r[2]) for r in known),'public counts')
+# Check rendered guide content separately from shared header, sidebar and related cards.
+from manuals import manuals
+from html import unescape
+from collections import Counter
+assert set(ids)==set(manuals), '상세 원고 누락 또는 미등록 원고'
+questions=[]
+copies={}
+for u in ids:
+ text=Path('bots',u.lower(),'index.html').read_text()
+ assert text.count('class="manual"')==1,u
+ guide=text.split('<div class="manual">')[1].split('<div class="facts">')[0]
+ qs=re.findall(r'<summary>(.*?)</summary>',guide)
+ assert len(qs)==3 and guide.count('</details>')==3,u
+ questions.extend(qs)
+ key=re.sub(r'<[^>]+>|\s+','',guide)
+ assert key not in copies,(u,copies.get(key))
+ copies[key]=u
+ graph=json.loads(re.search(r'application/ld\+json">(.*?)</script>',text)[1])['@graph']
+ assert graph[1]['about']['url']=='https://t.me/'+u,u
+ assert graph[1]['citation'],u
+ assert graph[1]['name']==unescape(re.search(r'<title>(.*?)</title>',text)[1]),u
+ assert graph[1]['description']==unescape(re.search('name="description" content="([^"]*)"',text)[1]),u
+assert not [q for q,n in Counter(questions).items() if n>1], '동일한 FAQ 질문 발견'
+for path in ['ranking','explore']:
+ text=Path(path,'index.html').read_text()
+ data=json.loads(re.search(r'application/ld\+json">(.*?)</script>',text)[1])['@graph'][1]
+ links=re.findall('<a class="entry" href="([^"]+)"',text)
+ assert [i['url'] for i in data['mainEntity']['itemListElement']]==[('https://botfathertelegram.github.io' if x.startswith('/') else '')+x for x in links]
+assert 'noindex' in Path('404.html').read_text()
+print(len(copies),'distinct guides,',len(questions),'unique FAQ questions, list markup OK')
 if '--online' not in sys.argv: sys.exit()
 def probe(u):
  time.sleep(.8)

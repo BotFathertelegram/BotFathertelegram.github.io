@@ -48,9 +48,13 @@ def publish(page,bots):
   switch='<a href="/explore/">전체 프로필 보기 →</a>' if ranking else '<a href="/ranking/">월간 순위 보기 →</a>'
   opts=''.join(f'<option>{esc(c)}</option>' for c in sorted({r[3] for r in data}))
   initial=''
+  pos=0
   for i,(u,n,m,c,day,ko,has) in enumerate(data[:25],1):
    url='/bots/'+u.lower()+'/' if has else 'https://t.me/'+u
-   initial+=f'<a class="entry" href="{url}"><b>{i}</b><div>{esc(n)}<small>@{u} · {esc(c)}</small></div><strong>{m:,}명</strong></a>'
+   if i==1 or m!=data[i-2][2]:pos=i
+   number=f'{m:,}명' if m else '미공개'
+   external='' if has else ' ↗'
+   initial+=f'<a class="entry" href="{url}"><b>{pos if m else "–"}</b><div>{esc(n)}{external}<small>@{u} · {esc(c)}</small></div><strong>{number}<small>{esc(day)}</small></strong></a>'
   body=f'''<section class="paper explore"><h1>{heading}</h1><p>{summary}</p><div class="shortcuts">{switch}<a href="/bots/">한국어 가이드 {len(bots)}개</a></div>
   <div class="filterbar"><input type="search" id="findBot" placeholder="이름 또는 @아이디" aria-label="프로필 검색"><select aria-label="분류" id="group"><option value="">전체 분류</option>{opts}</select><select id="lang" aria-label="가이드와 언어"><option value="">전체 유형</option><option value="guide">한국어 가이드</option><option value="ko">한글 프로필</option></select></div>
   <p id="resultCount" role="status">상위 25개 미리보기</p><div id="entries">{initial}</div><div class="pages"><button id="prevPage" disabled>이전</button><strong id="current"></strong><button id="nextPage" disabled>다음</button></div>

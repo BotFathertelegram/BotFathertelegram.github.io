@@ -44,8 +44,8 @@ def validate(bots):
   seen.add(key)
 def badge(u):
  return '<span class="ko">한국어 소개</span>' if u.lower() in ko else ''
-def details(u):
+def details(u,fee):
  key=u.lower()
  lang='한국어 프로필 확인 · 메뉴 지원 미확인' if key in ko else '한국어 지원 미확인'
  src='<a class="blue" href="'+sources[key]+'">운영자 안내 ↗</a>' if key in sources else ''
- return f'<div class="facts">{lang} · 공개 프로필 확인 {checks.get(key,"대기")}<br>요금 미확인은 무료 여부를 판단할 자료가 부족한 경우입니다. 실제 응답과 이용 조건은 실행 전에 확인하세요.{src}</div>'
+ return f'<div class="facts">{lang} · 공개 프로필 확인 {checks.get(key,"대기")}<br>{"현재 요금은 공개 자료에서 확인되지 않았습니다. " if fee=="요금 미확인" else ""}프로필 확인과 실제 작동 검증은 별개입니다.{src}</div>'
