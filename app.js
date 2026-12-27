@@ -11,10 +11,11 @@ function render(){
  if(!q)return
  const norm=x=>x.toLowerCase().replace(/[\s@·]/g,'')
  const key=norm(q.value)
+ const onlyKo=$('#korean')?.getAttribute?.('aria-pressed')==='true'
  let count=0
  for(const el of cards){
  const d=el.dataset
- el.hidden=!!((location.pathname.startsWith('/favorites')&&!saved.has(d.key))||(cat.value&&cat.value!==d.cat)||(fee.value&&fee.value!==d.price)||!norm(el.textContent).includes(key))
+ el.hidden=!!((onlyKo&&!el.querySelector('.ko'))||(location.pathname.startsWith('/favorites')&&!saved.has(d.key))||(cat.value&&cat.value!==d.cat)||(fee.value&&fee.value!==d.price)||!norm(el.textContent).includes(key))
  if(!el.hidden)count++
  }
  $('#total').textContent=count
@@ -27,11 +28,14 @@ for(const h of all('[data-id]'))h.onclick=()=>{
  render()
 }
 if(q){
+ const korean=$('#korean')
+ korean.onclick=()=>{korean.setAttribute('aria-pressed',korean.getAttribute('aria-pressed')!=='true');render()}
+ $('#resetAll').onclick=()=>{korean.setAttribute('aria-pressed','false');q.value=fee.value=cat.value='';sort.selectedIndex=0;sort.onchange();render()}
  q.oninput=cat.onchange=fee.onchange=render
- sort.onchange=()=>{for(const el of sort.selectedIndex?[...cards].sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name)):cards)$('.grid').append(el)}
+ sort.onchange=()=>{for(const el of sort.selectedIndex===2?[...cards].sort((a,b)=>b.dataset.order-a.dataset.order):sort.selectedIndex?[...cards].sort((a,b)=>a.dataset.name.localeCompare(b.dataset.name)):cards)$('.grid').append(el)}
  for(const t of all('.tags button'))t.onclick=()=>{
  if(location.pathname!='/'){location.href='/?q='+encodeURIComponent(t.textContent);return}
- q.value=t.textContent;cat.value=fee.value='';render();q.focus()
+ korean.setAttribute('aria-pressed','false');q.value=t.textContent;cat.value=fee.value='';render();q.focus()
  }
  q.value=new URLSearchParams(location.search).get('q')||''
 }
