@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://botfathertelegram.github.io/sitemap.xml
