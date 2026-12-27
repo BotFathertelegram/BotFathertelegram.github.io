@@ -1,6 +1,7 @@
 (()=>{
+const revision='?v='+Math.floor(Date.now()/3600000)
 const get=id=>document.getElementById(id),q=get('findBot'),group=get('group'),lang=get('lang'),rank=location.pathname.startsWith('/ranking/'),params=new URLSearchParams(location.search)
-let photos={};fetch('/photos.json').then(r=>r.json()).then(data=>{photos=data;if(rows.length)render()}).catch(()=>{})
+let photos={};fetch('/photos.json'+revision,{cache:'no-cache'}).then(r=>r.json()).then(data=>{photos=data;if(rows.length)render()}).catch(()=>{})
 const make=(tag,text)=>{const node=document.createElement(tag);node.textContent=text;return node}
 let page=0,rows=[]
 q.value=params.get('q')||''
@@ -30,7 +31,9 @@ function render(){
  get('current').textContent=(page+1)+' / '+size
  get('prevPage').disabled=page===0;get('nextPage').disabled=page+1>=size
 }
-fetch('/index-data.json').then(r=>r.json()).then(data=>{
+fetch('/index-data.json'+revision,{cache:'no-cache'}).then(r=>r.json()).then(data=>{
+ const summary=document.querySelector('.explore h1 + p')
+ if(summary)summary.textContent=rank?'공개 프로필 '+data.length.toLocaleString('ko-KR')+'개 중 월간 이용자 수가 표시된 '+data.filter(r=>r[2]).length.toLocaleString('ko-KR')+'개를 비교합니다.':'공개 프로필 '+data.length.toLocaleString('ko-KR')+'개를 검색하고 한국어 이용 가이드가 있는 봇을 골라보세요.'
  rows=data.filter(r=>!rank||r[2])
  q.oninput=lang.onchange=group.onchange=()=>{page=0;render()}
  for(const [id,d] of [['prevPage',-1],['nextPage',1]])get(id).onclick=()=>{page+=d;render();q.scrollIntoView({block:'center'})}
