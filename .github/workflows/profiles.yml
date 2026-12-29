@@ -7,8 +7,7 @@ on:
     branches: [main]
     paths: ['sync.py', '.github/workflows/profiles.yml']
 permissions:
-  contents: write
-  pages: write
+  contents: read
 concurrency: public-profile-refresh
 jobs:
   refresh:
@@ -16,18 +15,49 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
       - run: python3 sync.py
       - run: sh refresh.sh
+      - name: Prepare validated changes
+        run: |
+          git add profiles.json photos.json index-data.json review.json verified.json '*.html' sitemap.xml
+          git diff --cached --binary > "$RUNNER_TEMP/profiles.patch"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: profiles-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/profiles.patch
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: profiles-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/verified
       - name: Save verified public data
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -eu
-          git add profiles.json photos.json index-data.json review.json verified.json '*.html' sitemap.xml
+          patch="$RUNNER_TEMP/verified/profiles.patch"
+          test -f "$patch"
+          if [ ! -s "$patch" ]; then exit 0; fi
+          git apply --cached --include='profiles.json' --include='photos.json' --include='index-data.json' --include='review.json' --include='verified.json' --include='*.html' --include='sitemap.xml' "$patch"
           if git diff --cached --quiet; then exit 0; fi
           git config user.name github-actions
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Update verified bot profiles and public monthly counts"
+          gh auth setup-git
           git push origin HEAD:main
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

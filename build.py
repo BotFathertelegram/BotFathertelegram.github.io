@@ -12,6 +12,7 @@ google_tag='''<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
 </script>'''
+tool_policy="""<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="referrer" content="no-referrer">"""
 bots=[]
 for row in Path('bots.txt').read_text().splitlines():
  u,n,c,e,d,a,b,*fee=row.split('|')
@@ -37,7 +38,7 @@ def page(url,title,desc,body):
  tools='<script defer src="/tools.js"></script>' if url.startswith('/tools/') or url in ['/commands/','/chat-id/','/bot-api/','/submit/'] else ''
  app='<script defer src="/app.js"></script>' if 'data-id=' in body else ''
  tag='article' if url.startswith('/blog/') and url!='/blog/' else 'website'
- dest.write_text(f'''<!doctype html><html lang="ko"><head>{google_tag}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><meta property="og:type" content="{tag}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="텔레그램 봇 가이드" href="/rss.xml"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{data}</script>{app}{tools}</head><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap"><div class="footnav"><a href="/blog/">이용 가이드</a><a href="/rss.xml">RSS 구독</a><a href="/sitemap.xml">사이트맵</a></div>텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
+ dest.write_text(f'''<!doctype html><html lang="ko"><head>{tool_policy if tools else google_tag}<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>{meta}<meta name="description" content="{desc}"><link rel="canonical" href="{root+url}"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{root+url}"><meta property="og:type" content="{tag}"><meta property="og:locale" content="ko_KR"><meta name="twitter:card" content="summary"><link rel="alternate" type="application/rss+xml" title="텔레그램 봇 가이드" href="/rss.xml"><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="application/ld+json">{data}</script>{app}{tools}</head><body><header><div class="wrap">{nav}</div></header><main class="wrap">{body}</main><footer class="wrap"><div class="footnav"><a href="/blog/">이용 가이드</a><a href="/rss.xml">RSS 구독</a><a href="/sitemap.xml">사이트맵</a></div>텔레그램 봇 · 비공식 한국어 디렉토리　<a href="/submit/">봇 등록 및 오류 제보 ↗</a><p>GitHub 공개 문의에 토큰이나 개인정보를 올리지 마세요. 즐겨찾기는 현재 브라우저에만 저장됩니다.</p></footer></body></html>''')
 def icon(b):
  return f'<i style="--h:{(bots.index(b)*67+205)%360}">{b["e"]}{catalog.photo(b["u"])}</i>'
 def heart(b):

@@ -8,6 +8,11 @@ assert len(ids)==len(set(u.lower() for u in ids))
 pages=list(Path('.').rglob('index.html'))
 for html in Path('.').rglob('*.html'):
  source=html.read_text()
+ if '/tools.js"' in source or html.parent.as_posix() in ["chat-id","bot-api","tools/link","tools/json","submit","commands","tools"]:
+  assert 'googletagmanager.com' not in source and 'gtag(' not in source,html
+  assert '<head><meta http-equiv="Content-Security-Policy"' in source and "connect-src 'none'" in source,html
+  assert all(src in ('/tools.js','/app.js') for src in re.findall(r'<script[^>]* src="([^"]+)"',source)),html
+  continue
  assert '<head><script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TPR2NXB3"></script>' in source,html
  assert source.count('googletagmanager.com/')==source.count('GTM-TPR2NXB3')==source.count('function gtag(')==1,html
 urls=[n.text for n in ElementTree.parse('sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')]

@@ -1,21 +1,9 @@
-# Security Policy
+# 보안 문제 신고
 
-## Supported Versions
+현재 main 브랜치에서 배포하는 사이트와 자동 갱신 작업을 지원합니다.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+[비공개 신고](https://github.com/BotFathertelegram/BotFathertelegram.github.io/security/advisories/new)가 가능하면 영향받는 페이지, 확인 시점, 예상 영향과 민감정보를 제거한 재현 절차를 보내 주세요.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+비공개 신고가 열리지 않으면 공개 이슈에는 비공개 연락 방법을 요청하는 글만 남겨 주세요. 취약점 세부 사항, 봇 토큰, 대화 내용, 사용자 ID나 실제 API 응답은 공개하지 마세요.
 
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+토큰을 노출했다면 신고 답변을 기다리지 말고 BotFather에서 즉시 폐기하고 새 토큰을 발급하세요. 운영자는 신고 내용을 확인하고 수정 후 빌드와 검증을 거쳐 배포합니다.

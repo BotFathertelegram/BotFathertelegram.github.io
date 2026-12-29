@@ -1,1 +1,14 @@
 __pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+*.session
+*.session-*
+*.log
+.venv/
