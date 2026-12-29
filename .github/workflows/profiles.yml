@@ -23,6 +23,7 @@ jobs:
       - name: Prepare validated changes
         run: |
           git add profiles.json photos.json index-data.json review.json verified.json '*.html' sitemap.xml
+          python3 .github/check_credentials.py --index
           git diff --cached --binary > "$RUNNER_TEMP/profiles.patch"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
