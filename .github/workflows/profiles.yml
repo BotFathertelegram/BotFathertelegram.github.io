@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['sync.py', '.github/workflows/profiles.yml']
+    paths: ['sync.py', '.github/check_credentials.py', '.github/workflows/profiles.yml']
 permissions:
   contents: read
 concurrency: public-profile-refresh
