@@ -7,7 +7,7 @@ from collections import Counter
 pattern = re.compile(
     rb"[0-9]{6,12}:[A-Za-z0-9_-]{32,}"
     rb"|gh[pousr]_[A-Za-z0-9]{36,}|github_pat_[A-Za-z0-9_]{70,}"
-    rb"|sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{32,}"
+    rb"|(?<![A-Za-z0-9_-])sk-(?:proj-|svcacct-)?[A-Za-z0-9_-]{32,}"
     rb"|(?:AKIA|ASIA)[0-9A-Z]{16}|AIza[\w-]{35}"
     rb"|-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----"
     rb"|(?i:(?:api_key|password|bot_token|client_secret)\s*[:=]\s*['\"][\w+/=-]{16,}['\"])"
