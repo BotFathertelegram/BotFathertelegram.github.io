@@ -2,25 +2,25 @@
  "botfather": [
   "BotFather",
   "BotFather",
-  7873665,
+  7917291,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "quizbot": [
   "QuizBot",
   "Quiz Bot",
-  1586965,
+  1586361,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "stickers": [
   "Stickers",
   "Stickers Bot",
-  672744,
+  673044,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "thefeedreaderbot": [
@@ -28,7 +28,7 @@
   "Feed Reader Bot",
   null,
   4,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "missrose_bot": [
@@ -36,15 +36,15 @@
   "Rose",
   2187130,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "skeddybot": [
   "SkeddyBot",
   "Skeddy",
-  23887,
+  24407,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "vote": [
@@ -52,7 +52,7 @@
   "VoteBot",
   144692,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "wiki": [
@@ -60,47 +60,47 @@
   "Wikipedia Search",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "durgerkingbot": [
   "DurgerKingBot",
   "Durger King",
-  12660,
+  13114,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "discussbot": [
   "discussbot",
   "DiscussBot",
-  29578,
+  29611,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "telegraph": [
   "Telegraph",
   "Telegraph",
-  72143,
+  72764,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "grouphelpbot": [
   "GroupHelpBot",
   "Group Help",
-  2656391,
+  2676263,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "shieldy_bot": [
   "shieldy_bot",
   "Shieldy",
-  218687,
+  199251,
   9,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "rss2tg_bot": [
@@ -108,7 +108,7 @@
   "RSS bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "jh_python_bot": [
@@ -116,7 +116,7 @@
   "공시정보알림",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   true
  ],
  "grouphelp_ko_bot": [
@@ -124,7 +124,7 @@
   "GroupHelp KOREA",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   true
  ],
  "ifttt": [
@@ -132,31 +132,31 @@
   "IFTTT",
   null,
   4,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "vid": [
   "vid",
   "Video Search for YouTube",
-  226970,
+  227982,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "combot": [
   "combot",
   "Combot",
-  627790,
+  634069,
   9,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "controllerbot": [
   "ControllerBot",
   "Controller Bot",
-  274835,
+  274934,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "translatebot": [
@@ -164,7 +164,7 @@
   "Google Translate",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "gamebot": [
@@ -172,7 +172,7 @@
   "GameBot",
   213406,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "gif": [
@@ -180,15 +180,15 @@
   "GIF Search",
   136358,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "pic": [
   "pic",
   "Yandex Image Search",
-  4649876,
+  4670415,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "imdb": [
@@ -196,7 +196,7 @@
   "IMDb",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "bold": [
@@ -204,39 +204,39 @@
   "Markdown Bot",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "like": [
   "like",
   "LikeBot",
-  594254,
+  604833,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "dropmailbot": [
   "DropMailBot",
   "DropMail.me",
-  27700,
+  28116,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "gmailbot": [
   "GmailBot",
   "Gmail Bot",
-  36925,
+  37780,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "spambot": [
   "SpamBot",
   "Spam Info Bot",
-  35224076,
+  35080098,
   9,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "verifybot": [
@@ -244,15 +244,15 @@
   "Verify Bot",
   49858,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "premiumbot": [
   "PremiumBot",
   "Premium Bot",
-  8186042,
+  8302801,
   5,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "myidbot": [
@@ -260,7 +260,7 @@
   "IDBot",
   34653,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "getmyid_bot": [
@@ -268,15 +268,15 @@
   "Get My ID",
   79350,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "getidsbot": [
   "GetIDsBot",
   "GetIDs Bot",
-  29570,
+  29353,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "userinfobot": [
@@ -284,7 +284,7 @@
   "User Info • Get ID • IDbot",
   613569,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "showjsonbot": [
@@ -292,7 +292,7 @@
   "Show Json Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "idstickerbot": [
@@ -300,7 +300,7 @@
   "Get Sticker ID",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "botlistbot": [
@@ -308,7 +308,7 @@
   "BotList Bot 🤖",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "storebot": [
@@ -316,7 +316,7 @@
   "Telegram Store Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "timerxbot": [
@@ -324,7 +324,7 @@
   "매시간 알림 봇",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   true
  ],
  "bestpricechoice_bot": [
@@ -332,7 +332,7 @@
   "착한 가격 쿠팡 알림 봇",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   true
  ],
  "copilotofficialbot": [
@@ -340,15 +340,15 @@
   "Microsoft Copilot",
   11648,
   0,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "gpt4telegrambot": [
   "GPT4Telegrambot",
   "ChatGPT | Nano Banana | Seedance",
-  2940379,
+  2940241,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chatgpt_karfly_bot": [
@@ -356,23 +356,23 @@
   "Jadve AI Chat",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "livegrambot": [
   "LivegramBot",
   "Livegram Bot",
-  874675,
+  872850,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "manybot": [
   "Manybot",
   "Manybot",
-  734680,
+  728807,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chatfuelbot": [
@@ -380,15 +380,15 @@
   "Chatfuel",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "ytranslatebot": [
   "YTranslateBot",
   "Yandex Translate",
-  46374,
+  46868,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "babelgrambot": [
@@ -396,7 +396,7 @@
   "Babelgram",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "metricsbot": [
@@ -404,15 +404,15 @@
   "MetricsBot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "postbot": [
   "PostBot",
   "Post Bot",
-  954419,
+  949421,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "delorean_bot": [
@@ -420,7 +420,7 @@
   "DeLorean",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "trello_bot": [
@@ -428,7 +428,7 @@
   "Trello",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "githubbot": [
@@ -436,7 +436,7 @@
   "GitHub",
   null,
   6,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "feedmanbot": [
@@ -444,7 +444,7 @@
   "Feed Man Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "stickersearchbot": [
@@ -452,23 +452,23 @@
   "Sticker Search Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "fstikbot": [
   "fStikBot",
   "fStik — Stickers & Emoji",
-  556475,
+  558370,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "gamefactorybot": [
   "GameFactoryBot",
   "GameFactoryBot",
-  126365,
+  127162,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "hangbot": [
@@ -476,7 +476,7 @@
   "HangBot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "hangmanbot": [
@@ -484,7 +484,7 @@
   "Hangman Game",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chessbot": [
@@ -492,7 +492,7 @@
   "Chess Bot",
   null,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "triviabot": [
@@ -500,7 +500,7 @@
   "TriviaBot",
   null,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "welcomebot": [
@@ -508,23 +508,23 @@
   "JKAnime",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "alertbot": [
   "AlertBot",
   "Alert Bot",
-  12306,
+  12860,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chatkeeperbot": [
   "ChatKeeperBot",
   "ChatKeeperBot",
-  739823,
+  736167,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chatwarsbot": [
@@ -532,7 +532,7 @@
   "Chat Wars",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "protectronbot": [
@@ -540,7 +540,7 @@
   "Protectron",
   86212,
   9,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "fleepbot": [
@@ -548,15 +548,15 @@
   "Флип / Fleep",
   10229,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "cryptowhalebot": [
   "CryptoWhaleBot",
   "CryptoWhale",
-  10782,
+  10822,
   1,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "exchangeratesbot": [
@@ -564,7 +564,7 @@
   "Exchange Rates",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "currencyconverterbot": [
@@ -572,7 +572,7 @@
   "CurrencyConverter",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "newfileconverterbot": [
@@ -580,15 +580,15 @@
   "File Converter",
   62916,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "unobot": [
   "UnoBot",
   "UNO Bot",
-  46351,
+  46749,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "spotybot": [
@@ -596,15 +596,15 @@
   "Spotybot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "pdfbot": [
   "pdfbot",
   "PDF Bot",
-  15265,
+  14414,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "imagebot": [
@@ -612,15 +612,15 @@
   "ImageBot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "drwebbot": [
   "DrWebBot",
   "Dr.Web",
-  24450,
+  27232,
   9,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "rss4you_bot": [
@@ -628,7 +628,7 @@
   "RSS4YOU",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "andyrobot": [
@@ -636,7 +636,7 @@
   "Andy English Bot",
   14603,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "whatanimebot": [
@@ -644,7 +644,7 @@
   "WAIT: What Anime Is This",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "reversesearchbot": [
@@ -652,7 +652,7 @@
   "Reverse Search Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "ttsbot": [
@@ -660,7 +660,7 @@
   "Text To Speech 🔊",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "voicybot": [
@@ -668,15 +668,15 @@
   "Voicy 🇺🇦",
   10361,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "voicy": [
   "Voicy",
   "⚡️Аудио видео в текста расшифровка гс транскрибация",
-  166848,
+  171315,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "stickers_to_image_bot": [
@@ -684,7 +684,7 @@
   "Sticker2Image",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "contestbot": [
@@ -692,7 +692,7 @@
   "ContestBot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "jobs_bot": [
@@ -700,7 +700,7 @@
   "Jobs Bot",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "quizariumbot": [
@@ -708,15 +708,15 @@
   "Quizarium",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "werewolfbot": [
   "WerewolfBot",
   "Werewolf Moderator [☮]",
-  54734,
+  54878,
   7,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "chessy_bot": [
@@ -724,7 +724,7 @@
   "Chess Bot",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "groupbutler_bot": [
@@ -732,7 +732,7 @@
   "Group Butler",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "stickerdownloadbot": [
@@ -740,7 +740,7 @@
   "Sticker Downloader",
   33637,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "pollbot": [
@@ -748,7 +748,7 @@
   "PollBot",
   null,
   2,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "songidbot": [
@@ -756,7 +756,7 @@
   "Song🆔",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "auddbot": [
@@ -764,7 +764,7 @@
   "AudD",
   null,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "tempmail_org_bot": [
@@ -772,7 +772,7 @@
   "Temp Mail ✉️ Official Bot",
   93131,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "pomodoro_timer_bot": [
@@ -780,31 +780,31 @@
   "Pomodoro Bot",
   12192,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "videotogifconverterbot": [
   "VideoToGifConverterBot",
   "Video to Gif Converter",
-  14592,
+  14222,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "roundvideobot": [
   "roundvideobot",
   "Round Video Bot",
-  36473,
+  36875,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "memingbot": [
   "memingbot",
   "Meming Bot",
-  55571,
+  55343,
   3,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "textmagicbot": [
@@ -812,7 +812,7 @@
   "Text Magic ✏️",
   null,
   10,
-  "2026-12-31",
+  "2027-01-01",
   false
  ],
  "dedustbot": [
@@ -842,9 +842,9 @@
  "solana_trojanbot": [
   "solana_trojanbot",
   "Trojan on Solana",
-  93032,
+  93591,
   1,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "phanes_bot": [
@@ -906,9 +906,9 @@
  "syntxaibot": [
   "syntxaibot",
   "Syntx AI",
-  461797,
+  457925,
   0,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "kandinsky21_bot": [
@@ -948,7 +948,7 @@
   "STON.fi Bot",
   null,
   1,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "bitpapa_bot": [
@@ -986,9 +986,9 @@
  "telepostbot": [
   "telepostbot",
   "TelepostBot",
-  563811,
+  557012,
   2,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "searcheebot": [
@@ -1002,9 +1002,9 @@
  "telemetr_io_bot": [
   "telemetr_io_bot",
   "Telemetrio",
-  171461,
+  172879,
   2,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "grokai": [
@@ -1066,9 +1066,9 @@
  "tggrowbot": [
   "tggrowbot",
   "TgGrow",
-  79387,
+  278193,
   2,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "channelactionsbot": [
@@ -1252,7 +1252,7 @@
   "StickerBot",
   null,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "foursquare": [
@@ -1300,7 +1300,7 @@
   "Sticker To GIF",
   null,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stickerset2packbot": [
@@ -1308,7 +1308,7 @@
   "StickerSetBot",
   null,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "topdf_bot": [
@@ -1316,7 +1316,7 @@
   "To PDF",
   null,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "birthdaycountbot": [
@@ -1354,9 +1354,9 @@
  "toolkitbot": [
   "toolkitbot",
   "Toolkit",
-  139461,
+  147080,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "megadrivepdf_bot": [
@@ -1394,9 +1394,9 @@
  "tempmailbot": [
   "TempMailBot",
   "Temp Mail",
-  null,
+  11882,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "mobile": [
@@ -1426,9 +1426,9 @@
  "tgtranslatorbot": [
   "tgtranslatorbot",
   "Translator",
-  25449,
+  25878,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "voice_remover_bot": [
@@ -1442,17 +1442,17 @@
  "taktextbot": [
   "taktextbot",
   "TAK! TEXT — Audio & Video Transcription",
-  17539,
+  17462,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "texifybot": [
   "texifybot",
   "Texify - Image to Text (OCR) - Photo to Text",
-  18877,
+  21120,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "rusvoicesbot": [
@@ -1498,9 +1498,9 @@
  "transcriber_bot": [
   "transcriber_bot",
   "Transcriber Bot",
-  35375,
+  33515,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "yaponamamabot": [
@@ -1612,7 +1612,7 @@
   "Tapas Clarín",
   null,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "farsitoenglishtranslatorbot": [
@@ -1626,9 +1626,9 @@
  "ttjfree_bot": [
   "ttjfree_bot",
   "打卡机器人 免费版",
-  19887,
+  19527,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sgbusunclebot": [
@@ -1642,9 +1642,9 @@
  "textextractorbot": [
   "textextractorbot",
   "ربات تبدیل عکس به متن",
-  31412,
+  10318,
   3,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "fanyi_bot": [
@@ -1676,7 +1676,7 @@
   "Стикеры | Темки | Шрифты | Эмодзи | Языки",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "getsongrobot": [
@@ -1866,9 +1866,9 @@
  "steosvoice_bot": [
   "steosvoice_bot",
   "STEOS",
-  40804,
+  40932,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "opengatevpn_bot": [
@@ -1964,7 +1964,7 @@
   "ElevenLabs Озвучка текста — Sonora",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stats_tgbot": [
@@ -1972,7 +1972,7 @@
   "Stats Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "bastionsiegebot": [
@@ -2082,9 +2082,9 @@
  "toadbot": [
   "toadbot",
   "Жабабот с жабами и лягушками",
-  36738,
+  29086,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "music_vktg_bot": [
@@ -2138,9 +2138,9 @@
  "taro_mem_bot": [
   "taro_mem_bot",
   "Мем-таро",
-  378091,
+  926714,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ai_llm_chatgpt_bot": [
@@ -2164,7 +2164,7 @@
   "https://t.me/georgi2708",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "astro_vpnbot": [
@@ -2186,9 +2186,9 @@
  "talkme_chat_bot": [
   "talkme_chat_bot",
   "TalkMe Anon Chat | Анонимный Чат",
-  148114,
+  155101,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ads_zone_bot": [
@@ -2244,7 +2244,7 @@
   "Channel Check Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "crosser_bot": [
@@ -2378,9 +2378,9 @@
  "tgstat_bot": [
   "tgstat_bot",
   "TGStat Bot",
-  71239,
+  88679,
   4,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "wmarkbot": [
@@ -2396,7 +2396,7 @@
   "Бот аналитики каналов от telemetr.me",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "smmkingdombot": [
@@ -2404,7 +2404,7 @@
   "SmmKingdom",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "paywall_manager_bot": [
@@ -2444,7 +2444,7 @@
   "Таро Люкс ⚜️ Расклады",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "smoapp_bot": [
@@ -2452,7 +2452,7 @@
   "👤 Подписчики ❤️ Лайки",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "vp_good_bot": [
@@ -2481,10 +2481,10 @@
  ],
  "taroyesno_bot": [
   "Taroyesno_bot",
-  "TaroMagic Расклады Таро | Гороскопы | Руны | Психология",
+  "TaroMagic🔮 Расклады Таро | Гороскопы | Руны | Психология",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "my_ai_tarot_bot": [
@@ -2524,7 +2524,7 @@
   "TINDMEET Знакомства",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dailyastral_bot": [
@@ -2682,9 +2682,9 @@
  "tg_analytics_bot": [
   "tg_analytics_bot",
   "Telegram Analytics Bot",
-  280357,
+  271116,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "gpt4assistantsbot": [
@@ -2716,7 +2716,7 @@
   "Органайзер",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "numshop_bot": [
@@ -2732,7 +2732,7 @@
   "Telegram Forward",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "vipsub_bot": [
@@ -2852,7 +2852,7 @@
   "SnapTik - download TikTok video no watermark",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stikitty_bot": [
@@ -2860,7 +2860,7 @@
   "Stikitty | AI stickers",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "corona_clickerbot": [
@@ -2876,7 +2876,7 @@
   "Supermarket",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tonroll_bot": [
@@ -2884,7 +2884,7 @@
   "TON ROLL Games",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tvibot": [
@@ -2900,7 +2900,7 @@
   "МАКСИМ ДЛЯ ВОДИТЕЛЕЙ",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "wbmonprice_bot": [
@@ -2956,7 +2956,7 @@
   "Telega 🔥 Hot Deals",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "freelancegator_bot": [
@@ -3004,7 +3004,7 @@
   "Правда или Действие | Truth or Dare",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tegro_bot": [
@@ -3012,7 +3012,7 @@
   "TON Web3 — DEX App bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dreamvisionchat_bot": [
@@ -3084,7 +3084,7 @@
   "Смотреть фильмы онлайн",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "firstvds_notification_bot": [
@@ -3098,9 +3098,9 @@
  "trackbot": [
   "TrackBot",
   "TrackBot",
-  57749,
+  56528,
   4,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "airtrack_bot": [
@@ -3122,9 +3122,9 @@
  "tildaformsbot": [
   "tildaformsbot",
   "TildaForms",
-  20476,
+  19894,
   4,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "keepa_bot": [
@@ -3140,7 +3140,7 @@
   "Price Tracker & Alert Bot",
   null,
   4,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "noderss_bot": [
@@ -3162,9 +3162,9 @@
  "trafficrobot": [
   "trafficrobot",
   "push.tg - Email & Alerts",
-  13294,
+  15480,
   4,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "rickburpbot": [
@@ -3188,7 +3188,7 @@
   "Testgiver TON Bot",
   null,
   6,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "toncenter": [
@@ -3196,7 +3196,7 @@
   "toncenter.com bot",
   null,
   6,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "rawdatabot": [
@@ -3226,9 +3226,9 @@
  "truemafiabot": [
   "TrueMafiaBot",
   "🤵🏻 True Mafia",
-  964366,
+  955721,
   7,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "robokassapaymentbot": [
@@ -3258,9 +3258,9 @@
  "tribute": [
   "tribute",
   "Tribute",
-  1961764,
+  1937845,
   5,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "cryptobot": [
@@ -3428,7 +3428,7 @@
   "TON Help",
   null,
   6,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "kazpostbot": [
@@ -3474,9 +3474,9 @@
  "tele2kazakhstan_bot": [
   "Tele2Kazakhstan_bot",
   "Tele2 Kazakhstan",
-  54544,
+  52092,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "visaconciergebot": [
@@ -3668,7 +3668,7 @@
   "SudUz",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "pressbot": [
@@ -3684,7 +3684,7 @@
   "Tengri Feedback",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "poytaxtuz_bot": [
@@ -3900,7 +3900,7 @@
   "Свобода.Бот",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "aeza_support_bot": [
@@ -4044,7 +4044,7 @@
   "«Спали» ФСБешника",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "amonatbankbot": [
@@ -4068,7 +4068,7 @@
   "Soliq qonunchiligi",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stopoverpricebot": [
@@ -4076,7 +4076,7 @@
   "StopViolationBot",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "technodombonus_bot": [
@@ -4084,7 +4084,7 @@
   "Technodom Bot",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "torprojectsupportbot": [
@@ -4092,7 +4092,7 @@
   "Tor Project Support",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tourism_murojaat_bot": [
@@ -4100,7 +4100,7 @@
   "Turizm qo'mitasiga tezkor murojaat qilish boti!",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "utair_support_bot": [
@@ -4116,7 +4116,7 @@
   "Uzum Tezkor Support",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "villagetravel_bot": [
@@ -4209,10 +4209,10 @@
  ],
  "survivors_support_bot": [
   "survivors_support_bot",
-  "@survivors_support_bot",
+  "Допомога постраждалим від сексуального насильства",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "evorog_bot": [
@@ -4236,7 +4236,7 @@
   "Консультант:ка ДСО",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "marshzhinok_bot": [
@@ -4388,7 +4388,7 @@
   "SQB",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stop_russian_war_bot": [
@@ -4396,7 +4396,7 @@
   "STOP Russian War",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "idbanktelegram_bot": [
@@ -4436,7 +4436,7 @@
   "TheinsiderBox",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "turanbankbot": [
@@ -4601,10 +4601,10 @@
  ],
  "transparency": [
   "transparency",
-  "@transparency",
+  "Transparency Reports",
   null,
   9,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "euregulation": [
@@ -4748,7 +4748,7 @@
   "Telkomsel Care",
   null,
   8,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "unifiqueoficialbot": [
@@ -5020,7 +5020,7 @@
   "瞬搜 · 官方客服中心",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ghclone5bot": [
@@ -5058,9 +5058,9 @@
  "sosoaibot": [
   "sosoaibot",
   "SOSO搜搜",
-  1126070,
+  1249648,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "virus_play_bot": [
@@ -5082,9 +5082,9 @@
  "smartspeech_sber_bot": [
   "smartspeech_sber_bot",
   "SaluteSpeech Bot",
-  529093,
+  517437,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "digi4bot": [
@@ -5106,9 +5106,9 @@
  "tonrocketsupportbot": [
   "TonRocketSupportBot",
   "xRocket Support",
-  11653,
+  11962,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "iris_dp_bot": [
@@ -5196,7 +5196,7 @@
   "Поддержка — SaveYoutubeBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "playdecksupbot": [
@@ -5234,9 +5234,9 @@
  "tondating_bot": [
   "tondating_bot",
   "TON Dating",
-  65171,
+  65992,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "vseapki_bot": [
@@ -5306,9 +5306,9 @@
  "tonprison_bot": [
   "tonprison_bot",
   "Prison",
-  56626,
+  11985,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "edchess_bot": [
@@ -5458,9 +5458,9 @@
  "soundsapp_bot": [
   "soundsapp_bot",
   "Sounds",
-  1925997,
+  2227510,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "hypertag_bot": [
@@ -5484,7 +5484,7 @@
   "English Wikipedia Link Converter",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "unzip_edm115bot": [
@@ -5500,7 +5500,7 @@
   "TMHub",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tronix_robot": [
@@ -5508,7 +5508,7 @@
   "TRONIX",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "vpntelegramrobot": [
@@ -5522,17 +5522,17 @@
  "starsovbot": [
   "starsovbot",
   "StarsovBot | Купить Звезды Подарки",
-  1944639,
+  2768224,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "totalglitchbot": [
   "totalglitchbot",
   "Total Glitch",
-  260176,
+  59475,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "catsvpn_robot": [
@@ -5556,7 +5556,7 @@
   "Telegram Themes",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "the_rms_bot": [
@@ -5564,7 +5564,7 @@
   "RMS",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "wayback_machine_bot": [
@@ -5588,7 +5588,7 @@
   "TrashEmail",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "chatbridgebot": [
@@ -5612,7 +5612,7 @@
   "Sticker Convert Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "watchdogverifybot": [
@@ -5628,7 +5628,7 @@
   "Truecaller Search",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "moistikibot": [
@@ -5684,7 +5684,7 @@
   "Torrent Search Bot 🔎",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "videodownloadbot": [
@@ -5722,9 +5722,9 @@
  "spotseekbot": [
   "SpotSeekBot",
   "Music Downloader | Tracks, Albums, Playlists",
-  15193,
+  15201,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "gojosuperbot": [
@@ -5748,15 +5748,15 @@
   "Image to Text (OCR) bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "spotify_downloa_bot": [
   "Spotify_downloa_bot",
   "Spotify Music Downloader 🎵",
-  22562,
+  20187,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "rapidstreambot": [
@@ -5820,7 +5820,7 @@
   "Lottery Bot V2",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "appdo_bot": [
@@ -5844,7 +5844,7 @@
   "投稿机器人 2.0",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "zaihuabot": [
@@ -5924,7 +5924,7 @@
   "Словодел",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "octos_dao_miniapp_bot": [
@@ -5954,9 +5954,9 @@
  "tonnel_network_bot": [
   "tonnel_network_bot",
   "Tonnel Relayer Bot",
-  135192,
+  113648,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ainovum_bot": [
@@ -5970,9 +5970,9 @@
  "tapswap_bot": [
   "tapswap_bot",
   "TapSwap",
-  123588,
+  119132,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ghelpbot": [
@@ -6002,9 +6002,9 @@
  "tikloadtokbot": [
   "tikloadtokbot",
   "TikArchive | TikTok Downloader",
-  183272,
+  226551,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "giftspinnerbot": [
@@ -6018,9 +6018,9 @@
  "tgsoundbot": [
   "tgsoundbot",
   "Music Bot",
-  179444,
+  181140,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "modularbot": [
@@ -6042,9 +6042,9 @@
  "topgiftrobot": [
   "topgiftrobot",
   "TopGift",
-  121243,
+  115628,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "lydbot": [
@@ -6058,9 +6058,9 @@
  "skinfights_bot": [
   "skinfights_bot",
   "SkinFights",
-  100177,
+  87771,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "litpromo_bot": [
@@ -6146,9 +6146,9 @@
  "timefarmcryptobot": [
   "timefarmcryptobot",
   "Time Farm",
-  274872,
+  104435,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dogshouse_bot": [
@@ -6178,17 +6178,17 @@
  "tikgobot": [
   "tikgobot",
   "TikGo | TikTok Downloader",
-  84296,
+  84037,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tonrocketbot": [
   "tonrocketbot",
   "xRocket",
-  479643,
+  514872,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "main_mrkt_bot": [
@@ -6218,9 +6218,9 @@
  "subscribeappbot": [
   "subscribeappbot",
   "Tribute",
-  1694954,
+  1937845,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "randombeast_bot": [
@@ -6241,10 +6241,10 @@
  ],
  "sosocnbot": [
   "sosocnbot",
-  "@sosocnbot",
-  576421,
+  "SOSO搜搜🔞",
+  597725,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "anonimnyychatbot": [
@@ -6266,17 +6266,17 @@
  "tomarket_ai_bot": [
   "tomarket_ai_bot",
   "Tomarket App",
-  53250,
+  51346,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "theyescoin_bot": [
   "theyescoin_bot",
   "Yescoin",
-  360135,
+  50958,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "insideads_bot": [
@@ -6330,9 +6330,9 @@
  "towerton_bot": [
   "towerton_bot",
   "Tower 🏰",
-  71354,
+  59829,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "gramnetwork_bot": [
@@ -6410,25 +6410,25 @@
  "tatiuc_bot": [
   "tatiuc_bot",
   "TATI UC 24/7",
-  162830,
+  205498,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "spineraapp_bot": [
   "spineraapp_bot",
   "SPINERA",
-  155027,
+  129458,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "starmajorbot": [
   "starmajorbot",
   "Major",
-  349857,
+  155961,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "blumcryptobot": [
@@ -6474,9 +6474,9 @@
  "tiktokinfobot": [
   "tiktokinfobot",
   "معلومات تيك توك",
-  141587,
+  137528,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "gemsplaybot": [
@@ -6540,7 +6540,7 @@
   "Сновидец",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "visi_ibot": [
@@ -6700,7 +6700,7 @@
   "Save & Download Video or Music",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "yearresultsbot": [
@@ -6777,10 +6777,10 @@
  ],
  "sunnybot": [
   "sunnybot",
-  "@sunnybot",
+  "WetterBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "weatherbot": [
@@ -6817,10 +6817,10 @@
  ],
  "starterrabot": [
   "starterrabot",
-  "@starterrabot",
+  "Announcementbot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "maroonrobot": [
@@ -6836,7 +6836,7 @@
   "Вывод Звёзд Telegram Stars / ️Withdrawal of Telegram Stars",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "start_pybot": [
@@ -6844,7 +6844,7 @@
   "Free Stars/Robux/Голда",
   1692,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "hangjung_ai_bot": [
@@ -6860,15 +6860,15 @@
   "GSP_Ecology",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sors_star_bot": [
   "SORS_STAR_BOT",
-  "@SORS_STAR_BOT",
+  "𝐒𝐎𝐑𝐒 𝐒𝐓𝐀𝐑 ☊",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "korea_book_bot": [
@@ -7020,7 +7020,7 @@
   "WeatherAlertBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "kyweatherbot": [
@@ -7036,7 +7036,7 @@
   "StockNotif",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stockhub_kr_bot": [
@@ -7044,7 +7044,7 @@
   "StockHub 봇",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "astarothrobot": [
@@ -7060,7 +7060,7 @@
   "StarUNO - GIFTS",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "advancestars_bot": [
@@ -7076,7 +7076,7 @@
   "GerminAI 1.2 / Генерация видео",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sdt_restbot": [
@@ -7100,7 +7100,7 @@
   "AKBStart",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "koreanlangbot": [
@@ -7140,7 +7140,7 @@
   "Start Tracker",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "mr_zayafkachi_bot": [
@@ -7156,7 +7156,7 @@
   "𝗦𝘁𝗮𝗸𝗲 𝗕𝗼𝘁 𝗣𝗮𝘆𝗺𝗲𝗻𝘁",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "adventgame": [
@@ -7236,7 +7236,7 @@
   "Sunnah Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "anki_words_bot": [
@@ -7252,7 +7252,7 @@
   "Translate_Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "instanttranslatebot": [
@@ -7276,7 +7276,7 @@
   "Translation chatbot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "fangzhangbot": [
@@ -7337,18 +7337,18 @@
  ],
  "tranbot": [
   "TranBot",
-  "@TranBot",
+  "Translator",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "translatorbot": [
   "TranslatorBot",
-  "@TranslatorBot",
+  "translator",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "azun_bot": [
@@ -7364,7 +7364,7 @@
   "HOLD SFS",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dict_bot": [
@@ -7436,7 +7436,7 @@
   "TryRespeakBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "koreandramaseriesbot": [
@@ -7674,9 +7674,9 @@
  "starsbirdsbot": [
   "starsbirdsbot",
   "Stars Birds",
-  28578,
+  11363,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "news_custom_aggregator_bot": [
@@ -7716,7 +7716,7 @@
   "Tech Signals",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "rss_reader_ai_bot": [
@@ -7740,7 +7740,7 @@
   "TECH SHOP HELP",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "spikeenglishbot": [
@@ -7748,7 +7748,7 @@
   "Spike English Tutor",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "lingombot": [
@@ -7906,9 +7906,9 @@
  "travelmobile_bot": [
   "travelmobile_bot",
   "Travel Mobile Bot - SIM/eSIM",
-  41136,
+  43151,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "eddytravels_bot": [
@@ -7972,15 +7972,15 @@
   "Todo",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "task_reminders_bot": [
   "task_reminders_bot",
-  "Planner Reminders",
+  "🔔Planner Reminders",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "todo_taskbot": [
@@ -7988,7 +7988,7 @@
   "TODO Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "inspiretodobot": [
@@ -8020,7 +8020,7 @@
   "TaskyAI",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "remind_tasks_bot": [
@@ -8108,7 +8108,7 @@
   "Study material bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "anonymousquizbot": [
@@ -8140,7 +8140,7 @@
   "travel_krsk",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "thevisabot": [
@@ -8148,7 +8148,7 @@
   "The Visa Services",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "travel_planner_er_bot": [
@@ -8156,7 +8156,7 @@
   "TravelBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "openweatherbot": [
@@ -8228,15 +8228,15 @@
   "Study with me",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "study_ratna_chatbot": [
   "Study_Ratna_ChatBot",
-  "@Study_Ratna_ChatBot",
+  "Study_Ratna_ChatBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "inwordybot": [
@@ -8281,10 +8281,10 @@
  ],
  "texttofilebot": [
   "TextToFileBot",
-  "@TextToFileBot",
+  "Convert text to file",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "convertfilerobot": [
@@ -8404,7 +8404,7 @@
   "ترجمة Translation",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "translatobot": [
@@ -8412,7 +8412,7 @@
   "Translato",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "english_stories_bot": [
@@ -8460,7 +8460,7 @@
   "To do list manager",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "fs_todo_bot": [
@@ -8476,7 +8476,7 @@
   "ToDo List",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "booksforiitjee_bot": [
@@ -8492,23 +8492,23 @@
   "Study📚",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "study_ratna_litebot": [
   "Study_Ratna_LiteBot",
   "Study Ratna Lite",
-  41959,
+  26625,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "studymaterials223_bot": [
   "StudyMaterials223_bot",
-  "⚡Free Books Robot ⚡",
+  "⚡Free Books Robot 🤖 ⚡",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "zosee_image_bot": [
@@ -8652,7 +8652,7 @@
   "Stable Diffusion Free",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "edit_imagebot": [
@@ -8788,7 +8788,7 @@
   "Calendar",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "brieflyshort_bot": [
@@ -8820,7 +8820,7 @@
   "Summary Robot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "summarizer_textbot": [
@@ -8828,7 +8828,7 @@
   "ShortMe Text Summarizer Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sumuper_bot": [
@@ -8836,7 +8836,7 @@
   "Summary",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "anthropicbot": [
@@ -8852,7 +8852,7 @@
   "𝐁𝐨𝐭 𝐀𝐥-𝐒𝐮𝐦𝐦𝐚𝐫𝐲",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "lang_flashcards_bot": [
@@ -8884,7 +8884,7 @@
   "Tiếng Anh Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "weather_is_bot": [
@@ -8924,7 +8924,7 @@
   "Suma AI",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "group_summarizebot": [
@@ -8940,7 +8940,7 @@
   "Summary for channels [beta]",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "kling_ai_robot": [
@@ -8969,10 +8969,10 @@
  ],
  "studentbot": [
   "Studentbot",
-  "@Studentbot",
+  "Bot for Learning",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sbxsupport_bot": [
@@ -8988,7 +8988,7 @@
   "study group bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "isaservicebot": [
@@ -9020,7 +9020,7 @@
   "Study Things Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "cpbrasil_bot": [
@@ -9044,7 +9044,7 @@
   "💕🐴Support My little pony bot❤️🐴",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "irimo_metbot": [
@@ -9108,7 +9108,7 @@
   "⚙ TS Builder Bot | Konstruktor Bot | Maker Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "chattyportuguesebot": [
@@ -9236,23 +9236,23 @@
   "СТАРТ БОНУС",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "starfastrobot": [
   "starfastrobot",
   "STARFAST — Купить ТГ звезды | Премиум | Дешево",
-  152624,
+  136573,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "startavitobot": [
   "startavitobot",
   "Курс к миллиону: обучение продавцов",
-  11379,
+  null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "priemnovostei_bot": [
@@ -9266,9 +9266,9 @@
  "tonads_bot": [
   "tonads_bot",
   "TONAds",
-  878088,
+  884419,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "alamanappbot": [
@@ -9314,9 +9314,9 @@
  "sp055_bot": [
   "SP055_bot",
   "BLOXWRLD - CREATE FACE",
-  35076,
+  48887,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "mppssmond_bot": [
@@ -9340,7 +9340,7 @@
   "StarGuardNet",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "deeppaintbot": [
@@ -9380,15 +9380,15 @@
   "Переводчик с тарабарщины 💱",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "translate_yandex_bot": [
   "translate_yandex_bot",
-  "@translate_yandex_bot",
+  "Переводчик",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "langaitutorbot": [
@@ -9428,7 +9428,7 @@
   "GoodSchool",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "ctikerubot": [
@@ -9442,17 +9442,17 @@
  "tgemodzibot": [
   "tgemodzibot",
   "Создать эмодзи премиум | Стикеры",
-  229719,
+  226989,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sozdat_stikery_bot": [
   "sozdat_stikery_bot",
   "Создать стикеры♻️",
-  11598,
+  11167,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "duosticker_bot": [
@@ -9468,7 +9468,7 @@
   "Стикер бот",
   47284,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "emojicatalogbot": [
@@ -9482,9 +9482,9 @@
  "sticker_bot": [
   "sticker_bot",
   "Sticker Pack",
-  25585,
+  29914,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "themki_robot": [
@@ -9492,31 +9492,31 @@
   "Анонимная валентинка 💘",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sticbot": [
   "sticbot",
   "Stickers Bot",
-  21138,
+  14037,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "towebmbot": [
   "towebmbot",
   "Video Stickers • Видео Стикеры",
-  33939,
+  14081,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "sozdaistickeribot": [
   "SozdaiStickeriBot",
   "Создать стикеры бот и эмоджи",
-  22142,
+  22130,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "amongusinfobot": [
@@ -9548,7 +9548,7 @@
   "Spotify Music",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "wtsong_bot": [
@@ -9570,9 +9570,9 @@
  "tgmusicbot": [
   "Tgmusicbot",
   "Music",
-  18730,
+  14809,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "spokenenglish3_bot": [
@@ -9580,7 +9580,7 @@
   "آموزش ۳ جلسه مکالمه رایگان زبان",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "mkamalbot": [
@@ -9620,7 +9620,7 @@
   "TgGrow",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "vinoupbot": [
@@ -9634,9 +9634,9 @@
  "textpro_bot": [
   "Textpro_Bot",
   "Красивые шрифты ✒️",
-  397286,
+  402847,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "voicee_ai_bot": [
@@ -9684,7 +9684,7 @@
   "Сталкер бот",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "toptgcmc_bot": [
@@ -9692,7 +9692,7 @@
   "TOP TG CMC",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "moderator_rubot": [
@@ -9724,7 +9724,7 @@
   "ST_Sale",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "randomcoffee_official_bot": [
@@ -9764,7 +9764,7 @@
   "Текст в Аудио",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "voicemsgbot": [
@@ -9794,9 +9794,9 @@
  "starsfortasksbot": [
   "starsfortasksbot",
   "Starsomania",
-  105966,
+  null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "iraq4bot": [
@@ -9850,9 +9850,9 @@
  "song_vkm_bot": [
   "Song_Vkm_bot",
   "VK music bot",
-  251922,
+  288568,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tvm_musicbot": [
@@ -9900,7 +9900,7 @@
   "Text book",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "bookclubofficialbot": [
@@ -10049,10 +10049,10 @@
  ],
  "terabestbot": [
   "TeraBestBot",
-  "TeraBot Link To Video Bot | Tera Box DL | Terabot Downloader Bot",
-  101662,
+  "TeraBot Link To Video Bot | Tera Box | Terabot Video Downloader",
+  41162,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "chesscontestbot": [
@@ -10068,7 +10068,7 @@
   "Students Book Library",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "hotelrobot": [
@@ -10098,9 +10098,9 @@
  "sticker_nft_bot": [
   "sticker_nft_bot",
   "Sticker Pack",
-  23438,
+  29914,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dlstickersbot": [
@@ -10116,15 +10116,15 @@
   "My Favorite Stickers",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "stickersbot": [
   "stickersbot",
-  "@stickersbot",
+  "D",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "qr_irbot": [
@@ -10404,7 +10404,7 @@
   "Deutsch lernen Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "language_en_de_bot": [
@@ -10436,7 +10436,7 @@
   "Telegram Chess Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "lichesschallengebot": [
@@ -10500,7 +10500,7 @@
   "TaskinoBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "tomatobot": [
@@ -10508,7 +10508,7 @@
   "PomodoroBot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "pomodoro_freebot": [
@@ -10524,7 +10524,7 @@
   "Timer",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "dodaytaskbot": [
@@ -10548,7 +10548,7 @@
   "Timer Bot",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ],
  "cookerybot": [
@@ -10708,7 +10708,7 @@
   "Squad Signal — Crypto Predictions",
   null,
   10,
-  "2026-12-27",
+  "2027-01-01",
   false
  ]
 }
